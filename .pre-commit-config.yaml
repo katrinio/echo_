@@ -6,56 +6,20 @@ repos:
         name: Eslint
         files: ^src/static/js/.*\.js$
 
-  - repo: local
+  - repo: git@github.com:katrinio/utils.git
+    rev: v1.1.0
     hooks:
+      - id: check-git-identity
       - id: ruff-check
-        name: Ruff
-        entry: poetry run ruff check
-        language: system
-        types: [python]
-
       - id: mypy
-        name: MyPy
-        entry: poetry run python -m mypy src
-        language: system
-        types: [python]
-        pass_filenames: false
-
-      - id: djlint
-        name: djLint
-        entry: poetry run djlint --check
-        language: system
-        files: ^src/templates/.*\.html$
-
-      - id: stylelint
-        name: Stylelint
-        entry: ./node_modules/.bin/stylelint
-        language: system
-        files: ^src/static/.*\.css$
-
-      - id: pytest
-        name: Pytest
-        entry: poetry run python -m pytest
-        language: system
-        pass_filenames: false
-
       - id: poetry-check
-        name: Poetry check
-        entry: poetry check
-        language: system
-        files: ^pyproject\.toml$
-        pass_filenames: false
-
+      - id: djlint
+        files: ^src/templates/.*\.html$
+      - id: stylelint
+        files: ^src/static/.*\.css$
+      - id: pytest
       - id: js-tests
-        name: JS Tests
-        entry: npm run test:js
-        language: system
         files: ^(src/static/js/.*\.js|tests/js/.*\.test\.js)$
-        pass_filenames: false
-
       - id: alembic-check
-        name: Alembic check
         entry: poetry run alembic -c src/orm/alembic.ini check
-        language: system
         files: ^src/orm/.*\.py$
-        pass_filenames: false
