@@ -1,25 +1,27 @@
 repos:
-  - repo: https://github.com/pre-commit/mirrors-eslint
-    rev: v9.39.1
-    hooks:
-      - id: eslint
-        name: Eslint
-        files: ^src/static/js/.*\.js$
-
   - repo: git@github.com:katrinio/utils.git
-    rev: v1.1.0
+    rev: v1.1.2
     hooks:
+      # Repository
       - id: check-git-identity
+      - id: poetry-check
+
+      # Python quality
       - id: ruff-check
       - id: mypy
-      - id: poetry-check
+      - id: pytest
+
+      # Frontend
       - id: djlint
         files: ^src/templates/.*\.html$
       - id: stylelint
         files: ^src/static/.*\.css$
-      - id: pytest
       - id: js-tests
         files: ^(src/static/js/.*\.js|tests/js/.*\.test\.js)$
+      - id: eslint
+        files: ^src/static/js/.*\.js$
+
+      # Database
       - id: alembic-check
         entry: poetry run alembic -c src/orm/alembic.ini check
         files: ^src/orm/.*\.py$
