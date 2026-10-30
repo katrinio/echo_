@@ -1,5 +1,5 @@
 repos:
-  - repo: git@github.com:katrinio/utils.git
+  - repo: git@github.com:katrinio/shared-utils.git
     rev: v1.1.2
     hooks:
       # Repository
