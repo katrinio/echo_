@@ -1,10 +1,17 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Usage: scripts/deploy.sh <release tag or commit SHA>
+REF="${1:-}"
+if [[ ! "$REF" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ && ! "$REF" =~ ^[0-9a-f]{7,40}$ ]]; then
+  echo "ERROR: give a release tag (v1.2.3) or a commit SHA"
+  exit 1
+fi
+
 cd /home/katrin/projects/echo_
 
-git fetch origin main
-git reset --hard origin/main
+git fetch --tags origin
+git checkout --force --detach "$REF"
 
 echo_version="$(git rev-parse --short HEAD)"
 echo "Deploying Echo version: ${echo_version}"
