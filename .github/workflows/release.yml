@@ -1,4 +1,4 @@
-name: ↗️️Release
+name: ↗️ Release
 
 on:
   push:
@@ -7,6 +7,7 @@ on:
 
 jobs:
   release:
+    name: ↗️ Release
     uses: katrinio/shared-utils/.github/workflows/release.yml@main
     with:
       release-name: 'echo_ > v${nextRelease.version}'

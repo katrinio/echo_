@@ -1,4 +1,4 @@
-name: ✓ Quality Gates
+name: 🧪 Tests
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
 
 jobs:
   python-style:
-    name: 🐍 Python Style
+    name: 🐍 Python style
     runs-on: ubuntu-latest
 
     steps:
@@ -33,7 +33,7 @@ jobs:
         run: env -u VIRTUAL_ENV -u POETRY_ACTIVE poetry run djlint src/templates --check
 
   frontend-style:
-    name: 🎨 Frontend Style
+    name: 🎨 Frontend style
     runs-on: ubuntu-latest
 
     steps:
@@ -76,7 +76,7 @@ jobs:
         run: env -u VIRTUAL_ENV -u POETRY_ACTIVE poetry run pytest
 
   js-tests:
-    name: 🟨 JS Tests
+    name: 🟨 JS tests
     runs-on: ubuntu-latest
 
     steps:

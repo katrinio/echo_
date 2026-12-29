@@ -1,8 +1,8 @@
-name: 💨 Smoke Test
+name: 💨 Smoke
 
 on:
   workflow_run:
-    workflows: ["✓ Quality Gates"]
+    workflows: ["🧪 Tests"]
     types: [completed]
 
 jobs:
