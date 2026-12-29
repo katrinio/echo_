@@ -20,6 +20,7 @@ Echo uses a trimmed-down set of commit types.
 | `docs`     | —       | Documentation, README, release notes             | `docs(readme): update setup guide`      |
 | `test`     | —       | Tests                                            | `test(tags): add tag page tests`        |
 | `ci`       | —       | CI/CD, Actions, Poetry, pre-commit, dependencies | `ci(release): add semantic release`     |
+| `chore(deps)` | Patch | Updated runtime dependencies, from Dependabot     | `chore(deps): bump sqlalchemy`          |
 
 ---
 

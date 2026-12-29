@@ -215,5 +215,6 @@ In pre-commit, linters run on changed files where possible; MyPy, pytest, JS tes
 
 CI (`.github/workflows/`):
 - `quality_gates.yml` — Python style, Frontend style, Python tests, JS tests, Migrations
-- `smoke.yml` — runs after quality gates and executes middleware smoke tests
-- `release.yml` — semantic-release, publishes a draft release on push to main
+- `smoke.yml` — runs after quality gates of a pull request and executes middleware smoke tests
+- `release.yml` — on push to main: quality gates, then semantic-release, then the deploy of a new release
+- `deploy.yml` — deploys a release tag; by hand also any tag or commit, for a rollback
