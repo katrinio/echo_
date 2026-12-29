@@ -15,8 +15,9 @@ updates:
       security:
         applies-to: security-updates
         patterns: ["*"]
-      minor-and-patch:
-        update-types: [minor, patch]
+      # One pull request for the rest: every one changes the lock file and conflicts with the others.
+      weekly:
+        patterns: ["*"]
   - package-ecosystem: npm
     directory: /
     schedule:
@@ -30,5 +31,5 @@ updates:
       security:
         applies-to: security-updates
         patterns: ["*"]
-      minor-and-patch:
-        update-types: [minor, patch]
+      weekly:
+        patterns: ["*"]
