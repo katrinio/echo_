@@ -35,9 +35,9 @@
         <datalist id="tag-options">
             {% for tag in all_tags %}
                 <option value="{{ tag.name }}">
-                {% endfor %}
-            </datalist>
-            <button type="submit">Save</button>
-        </form>
-        <script src="{{ static_url(request, 'js/milestones/date.js') }}" defer></script>
-    {% endblock %}
+            {% endfor %}
+        </datalist>
+        <button type="submit">Save</button>
+    </form>
+    <script src="{{ static_url(request, 'js/milestones/date.js') }}" defer></script>
+{% endblock %}
