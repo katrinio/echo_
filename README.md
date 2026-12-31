@@ -15,7 +15,7 @@ Life doesn’t need a log of everything. Just milestones.
 [![License: MIT](https://img.shields.io/badge/License-MIT-40583f)](LICENSE)
 ![Keyboard first](https://img.shields.io/badge/keyboard-first-40583f)
 
-<img src="docs/screenshots/readme-timeline.webp" width="720" alt="Jamie's timeline of ten milestones from the start of summer to Moth growing up in November" />
+<img src="docs/screenshots/readme-timeline.webp" width="500" alt="Jamie's timeline of ten milestones from the start of summer to Moth growing up in November" />
 
 </div>
 
