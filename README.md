@@ -15,7 +15,7 @@ Life doesn’t need a log of everything. Just milestones.
 [![License: MIT](https://img.shields.io/badge/License-MIT-40583f)](LICENSE)
 ![Keyboard first](https://img.shields.io/badge/keyboard-first-40583f)
 
-<!-- Add the current timeline screenshot here: docs/screenshots/readme-timeline.webp -->
+<img src="docs/screenshots/readme-timeline.webp" width="720" alt="Jamie's timeline of ten milestones from the start of summer to Moth growing up in November" />
 
 </div>
 
@@ -42,14 +42,14 @@ with a title, date, description, and tags.
 
 Some memories need a paragraph. Others need a single line.
 
-<!-- Add a milestone detail screenshot here: docs/screenshots/readme-milestone.webp -->
+<img src="docs/screenshots/readme-milestone.webp" width="720" alt="Found Moth, Jamie’s 17 July entry about finding a muddy puppy near the beach, tagged Cornwall and Moth" />
 
 ### Tags and search
 
 Give related moments the same tag, browse them together, or find an entry
 by searching its title or description.
 
-<!-- Add a tag or search view screenshot here: docs/screenshots/readme-tag.webp -->
+<img src="docs/screenshots/readme-tag.webp" width="720" alt="Five milestones tagged MOTH, from finding the puppy in July to seeing him grow up in November" />
 
 ### Terminal
 
@@ -70,7 +70,7 @@ Press `/` to focus the terminal input, then try:
 | `tree` | Open the chronological tree |
 | `help` | Show available commands |
 
-<!-- Add a terminal or tree view screenshot here: docs/screenshots/readme-terminal.webp -->
+<img src="docs/screenshots/readme-terminal.webp" width="720" alt="Jamie’s tree command groups the 2026 milestones by month, including the falling out and reunion with Alfie" />
 
 See [keyboard controls](docs/controls.md) for more.
 
@@ -78,7 +78,7 @@ See [keyboard controls](docs/controls.md) for more.
 
 The journal is also accessible in a mobile browser.
 
-<!-- Add a mobile screenshot here: docs/screenshots/readme-mobile.webp -->
+<img src="docs/screenshots/readme-mobile.webp" width="390" alt="Mobile view of Jamie’s journal tree with July, August, September and November entries above the terminal prompt" />
 
 ## Getting started
 
